@@ -8,7 +8,7 @@ st.title("🎙️ Multi-Model ASR Evaluation Dashboard")
 # Load consolidated data
 @st.cache_data
 def load_data():
-    return pd.read_csv("training/master_model_evals.csv")
+    return pd.read_csv("master_model_evals.csv")
 
 df = load_data()
 
